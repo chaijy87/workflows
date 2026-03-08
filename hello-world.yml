@@ -1,0 +1,9 @@
+name: 我的第一个自动化任务  # 任务名字
+on: [push]                # 触发条件：当你提交代码（push）时触发
+
+jobs:
+  say-hello:              # 任务 ID
+    runs-on: ubuntu-latest # 运行环境：在云端的 Ubuntu 系统上跑
+    steps:
+      - name: 打印问候语
+        run: echo "你好，GitHub Actions 已启动！"
